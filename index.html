@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="dark">
+<html lang="fr" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,7 +7,7 @@
 <meta name="description" content="Guides honnêtes sur les revenus complémentaires : parrainage, freelance, contenu, revente, IA. Méthodes testées, risques expliqués, aucun gain promis.">
 <meta name="robots" content="index, follow">
 <meta name="google-adsense-account" content="ca-pub-2547384326242565">
-<meta name="theme-color" content="#0b0c0f">
+<meta name="theme-color" content="#f6f3ea">
 <link rel="canonical" href="https://moneyflow2026.com/">
 <meta property="og:title" content="MONEYFLOW — Gagner de l'argent, sans bluff">
 <meta property="og:description" content="Méthodes testées, vrais chiffres, risques expliqués. Aucun gain promis.">
@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://moneyflow2026.com/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<script>try{if(localStorage.getItem('mf_theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+<script>try{if(localStorage.getItem('mf_theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2547384326242565" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"MONEYFLOW","url":"https://moneyflow2026.com","description":"Guides honnêtes sur les revenus complémentaires en ligne.","inLanguage":"fr-FR"}
@@ -25,8 +25,7 @@
 {"@context":"https://schema.org","@type":"Organization","name":"MONEYFLOW","url":"https://moneyflow2026.com","logo":"https://moneyflow2026.com/assets/mark.svg","sameAs":["https://discord.gg/p5t4xSYQ","https://t.me/+zNb_zWH1geI2NDlk"]}
 </script>
 <style>
-:root{--bg:#0b0c0f;--border:#2b2f39;--text:#f3f4f6;--muted:#a3a7b2;--accent:#3ddc97;--accent-ink:#06251a;--warn:#e8a33d;--ink:#14161a}
-[data-theme="light"]{--border:#dcdcd5;--text:#14161a;--muted:#5d616b;--accent:#0f8a5f;--accent-ink:#ffffff;--warn:#a5650a}
+:root{--ink:#25231d}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
@@ -40,20 +39,30 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .links a:hover{color:var(--text)}
 .toggle{color:var(--text);cursor:pointer;display:flex}
 h2{font-size:clamp(30px,4.6vw,46px);line-height:1.05}
-section{padding:44px 0}
+section{padding:56px 0}
 .head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}
 .head a{font-size:15px;font-weight:600;color:var(--muted);white-space:nowrap;padding:8px 0}
 .head a:hover{color:var(--text)}
 
 /* Stories */
-.sts{display:flex;gap:14px;overflow-x:auto;padding:10px 20px 6px;margin:0 -20px;scrollbar-width:none}
-.sts::-webkit-scrollbar,.feed::-webkit-scrollbar{display:none}
-.st{flex:0 0 76px;text-align:center;font-size:12px;color:var(--muted)}
-.st i{display:block;width:76px;height:76px;border-radius:50%;background:var(--c);border:4px solid var(--bg);outline:3px solid var(--c);outline-offset:-1px;margin-bottom:8px;transition:transform .2s}
-.st.seen i{outline-color:var(--border)}
+.sub{color:var(--muted);font-size:17px;margin-top:6px}
+.sts{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin-top:20px}
+.st{background:var(--c);color:var(--ink);border-radius:28px;padding:10px 8px 16px;text-align:center;font-weight:600;font-size:15px;transition:transform .2s}
+.st .face{width:100%;height:auto;margin:6px auto 4px}
 .st span{display:block;white-space:nowrap}
-.st:hover i{transform:scale(1.05) rotate(-4deg)}
-.st:active i{transform:scale(.94)}
+.plus{margin-top:14px}
+.plus summary,.faq summary{cursor:pointer;list-style:none;font-weight:600;min-height:44px;display:flex;align-items:center}
+.plus summary{color:var(--muted);font-size:15px}
+.plus summary::-webkit-details-marker,.faq summary::-webkit-details-marker{display:none}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:20px}
+.why strong{font-size:18px;font-weight:600}
+.why p{margin-top:4px;color:var(--muted)}
+.faq details{border-top:1px solid var(--border)}
+.faq h2+details{border-top:0}
+.faq summary{font-size:17px;min-height:56px;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";font-size:24px;font-weight:400;color:var(--muted)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{color:var(--muted);padding-bottom:18px}
 .face{display:block;width:100%;height:100%}
 .ey{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
 .st:nth-child(3n) .ey{animation-delay:1.3s}.st:nth-child(3n+1) .ey{animation-delay:2.9s}
@@ -61,7 +70,7 @@ section{padding:44px 0}
 
 /* Hero */
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:36px 0 44px}
-.hero h1{font-size:clamp(46px,7.4vw,86px);line-height:.96}
+.hero h1{font-size:clamp(40px,5.6vw,66px);line-height:1.04}
 .hero h1 em{font-style:normal;white-space:nowrap;color:var(--accent)}
 .lead{color:var(--muted);font-size:19px;margin-top:18px;max-width:440px}
 .pick{background:var(--surface);border-radius:36px;padding:22px}
@@ -75,11 +84,12 @@ section{padding:44px 0}
 .seg input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
 .top1{display:grid;grid-template-columns:1fr 96px;align-items:center;gap:8px;background:var(--c);color:var(--ink);border-radius:26px;padding:20px 16px 20px 20px;transition:background .25s}
 .top1 small{font-size:14px;font-weight:600}
-.top1 strong{display:block;font-family:Gabarito,Inter,sans-serif;font-weight:700;font-size:30px;line-height:1.05;margin:2px 0 6px}
+.top1 strong{display:block;font-family:"Source Serif 4",Georgia,serif;font-weight:500;font-size:30px;line-height:1.05;margin:2px 0 6px}
 .top1 p{font-size:15px;line-height:1.4}
-.also{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
-.also a{background:var(--surface-2);border-radius:20px;padding:14px 16px;font-weight:600;font-size:15px;line-height:1.25;min-height:52px;display:flex;align-items:center}
-.top1:active,.also a:active,.m:active,.post:active{transform:scale(.98)}
+.top1 .btn{grid-column:1/-1;justify-content:center;min-height:52px;font-size:16px;margin-top:8px}
+.or{font-size:15px;color:var(--muted);padding:12px 8px 0}
+.or a{color:var(--text);font-weight:600;text-decoration:underline;text-underline-offset:4px;display:inline-block;padding:8px 0}
+.top1:active,.st:active,.post:active{transform:scale(.98)}
 
 /* Articles */
 .feed{display:grid;grid-auto-flow:column;grid-auto-columns:min(78vw,300px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px;scroll-padding:20px;scrollbar-width:none}
@@ -89,22 +99,10 @@ section{padding:44px 0}
 .post span{font-size:13px;color:var(--muted)}
 .post h3{font-size:19px;line-height:1.15;margin-top:4px}
 
-/* Méthodes */
-.ms{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.m{background:var(--c);color:var(--ink);border-radius:32px;padding:22px;display:flex;flex-direction:column;transition:transform .2s}
-.m .face{width:84px;height:84px;margin:-8px 0 auto -10px}
-.m h3{font-size:27px;line-height:1.05;margin-top:22px}
-.m p{font-size:15px;line-height:1.4;margin-top:6px}
-.m b{font-size:14px;font-weight:600;margin-top:12px}
-.m.big{grid-column:span 2;grid-row:span 2;padding:30px}
-.m.big .face{width:190px;height:190px;margin:-18px 0 auto -20px}
-.m.big h3{font-size:clamp(40px,5vw,60px)}
-.m.big p{font-size:18px;max-width:380px}
-.m:last-child{grid-column:span 1}
 .others{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .others a{font-size:15px;padding:11px 18px;border-radius:999px;background:var(--surface)}
 .others a:hover{background:var(--surface-2)}
-@media(hover:hover){.m:hover,.post:hover{transform:translateY(-4px)}}
+@media(hover:hover){.st:hover,.post:hover{transform:translateY(-4px)}}
 
 /* Règles + outils */
 .duo{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}
@@ -119,9 +117,9 @@ section{padding:44px 0}
 .tool span,.fine{font-size:14px;color:var(--muted)}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;font-weight:600;font-size:15px;white-space:nowrap}
 .btn-ghost{background:var(--surface-2)}
-.btn-ink{background:#14161a;color:#fff}
+.btn-ink{background:#25231d;color:#fff}
 .fine{margin-top:12px}
-.news{background:#ffd84d;color:var(--ink);border-radius:36px;padding:32px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;--muted:#3d3a2a;--accent:#14161a;--accent-ink:#fff;--bg:#fff;--text:#14161a;--border:#fff;--warn:#8a1f11}
+.news{background:#bfdcc4;color:var(--ink);border-radius:36px;padding:36px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;--muted:#3b4a3e;--accent:#25231d;--accent-ink:#fff;--bg:#fff;--text:#25231d;--border:#fff;--warn:#8a1f11}
 .news p{font-size:17px;margin-top:8px}
 .ad{margin:0}
 footer{padding:32px 0 48px;font-size:14px;color:var(--muted)}
@@ -136,29 +134,25 @@ footer .fl{display:flex;gap:20px;flex-wrap:wrap}
 .sv{height:100%;display:flex;flex-direction:column;padding:18px 24px 28px;position:relative}
 .bars{display:flex;gap:5px}
 .bars i{flex:1;height:4px;border-radius:4px;background:rgba(20,22,26,.22)}
-.bars i.on{background:#14161a}
+.bars i.on{background:#25231d}
 .sv header{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-weight:600}
 .sv button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .sv .x{min-width:44px;min-height:44px;font-weight:600;text-align:right;position:relative;z-index:3}
 .sv .big{width:min(100%,44vh);margin:auto auto -4%}
-.sv .say{font-family:Gabarito,Inter,sans-serif;font-weight:700;font-size:clamp(25px,7.4vw,33px);line-height:1.12;letter-spacing:-.015em;margin:20px 0 24px;min-height:5.7em}
+.sv .say{font-family:"Source Serif 4",Georgia,serif;font-weight:500;font-size:clamp(25px,7.4vw,33px);line-height:1.12;letter-spacing:-.015em;margin:20px 0 24px;min-height:5.7em}
 .sv .go{position:relative;z-index:3;justify-content:center;min-height:52px}
 .zone{position:absolute;top:70px;bottom:100px;z-index:2}
 .zone.l{left:0;width:34%}.zone.r{right:0;width:66%}
-.zone:focus-visible{outline-color:#14161a;outline-offset:-6px;border-radius:20px}
+.zone:focus-visible{outline-color:#25231d;outline-offset:-6px;border-radius:20px}
 
 @media(max-width:860px){
   .hero{grid-template-columns:1fr;gap:22px;padding:20px 0 28px}
   .lead{font-size:17px;margin-top:12px}
   .pick{border-radius:32px;padding:16px}
-  section{padding:30px 0}
-  .ms{grid-template-columns:1fr 1fr;gap:10px}
-  .m{border-radius:28px;padding:18px}
-  .m .face{width:68px;height:68px}
-  .m h3{font-size:23px}
-  .m.big{grid-row:auto;padding:22px}
-  .m.big .face{width:130px;height:130px}
-  .m.big p{font-size:16px}
+  section{padding:36px 0}
+  .sts{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+  .st{border-radius:22px;padding:4px 0 12px;font-size:12px}
+  .why{grid-template-columns:1fr;gap:18px}
   .duo,.news{grid-template-columns:1fr;gap:10px}
   .box,.news{border-radius:32px;padding:24px}
 }
@@ -166,9 +160,12 @@ footer .fl{display:flex;gap:20px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/mf-base.css">
+<link rel="stylesheet" href="assets/mf-base.css?v=4">
 <script defer src="assets/newsletter.js"></script>
-<link rel="preload" href="assets/fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "C'est gratuit ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Tous les guides se lisent sans payer et sans créer de compte."}}, {"@type": "Question", "name": "Par quoi commencer sans argent ?", "acceptedAnswer": {"@type": "Answer", "text": "Par une méthode qui ne demande rien à avancer : le freelance si tu as une compétence, sinon le parrainage ou les jobs rapides."}}, {"@type": "Question", "name": "Combien je peux gagner ?", "acceptedAnswer": {"@type": "Answer", "text": "Ça dépend de ton temps, de ta méthode et de ta régularité. On ne promet aucun montant, et tu peux te méfier de ceux qui le font."}}, {"@type": "Question", "name": "Comment MoneyFlow gagne de l'argent ?", "acceptedAnswer": {"@type": "Answer", "text": "Avec la publicité et des liens affiliés, toujours signalés. Si tu t'inscris par un de ces liens, on peut toucher une commission, sans surcoût pour toi."}}]}
+</script>
 </head>
 <body>
 
@@ -191,47 +188,49 @@ footer .fl{display:flex;gap:20px;flex-wrap:wrap}
 <nav>
   <div class="wrap">
     <a href="index.html" class="logo"><span></span>MoneyFlow</a>
-    <div class="links">
-      <a href="moneyflow-commencer-ici.html">Guide</a><a href="moneyflow-blog.html">Blog</a><a href="#methodes">Méthodes</a><a href="moneyflow-quiz.html">Quiz</a><a href="https://discord.gg/p5t4xSYQ" target="_blank" rel="noopener">Discord</a>
-    </div>
+    <div class="links"><a href="#pick">Trouver ma méthode</a><a href="#methodes">Méthodes</a><a href="moneyflow-blog.html">Articles</a><a href="https://t.me/+zNb_zWH1geI2NDlk" target="_blank" rel="noopener">Telegram</a></div>
     <button class="toggle" onclick="var t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('mf_theme',t)}catch(e){}" aria-label="Changer de thème">
       <svg class="icon"><use href="#i-moon"/></svg>
     </button>
-<details class="mf-menu"><summary>Menu</summary><div class="mf-panel"><a href="moneyflow-commencer-ici.html">Commencer ici</a><a href="moneyflow-quiz.html">Quiz</a><a href="#methodes">Méthodes</a><a href="moneyflow-blog.html">Blog</a><a href="moneyflow-comparatif-parrainage.html">Comparatif parrainage</a><a href="moneyflow-newsletter.html">Newsletter</a><a href="https://t.me/+zNb_zWH1geI2NDlk" target="_blank" rel="noopener">Telegram</a><a href="https://discord.gg/p5t4xSYQ" target="_blank" rel="noopener">Discord</a></div></details>
+<details class="mf-menu" onclick="if(event.target.closest('a'))this.open=false"><summary>Menu</summary><div class="mf-panel"><a href="#pick">Trouver ma méthode</a><a href="#methodes">Toutes les méthodes</a><a href="moneyflow-blog.html">Articles</a><a href="moneyflow-comparatif-parrainage.html">Offres de parrainage</a><a href="https://t.me/+zNb_zWH1geI2NDlk" target="_blank" rel="noopener">Telegram</a></div></details>
   </div>
 </nav>
 
 <main class="wrap">
-  <div class="sts" aria-label="Les méthodes en stories"><a class="st" href="moneyflow-freelance.html" data-k="freelance"><i style="--c:#3ddc97"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g fill="none" stroke="#14161a" stroke-width="5"><circle cx="33" cy="45" r="14"/><circle cx="67" cy="45" r="14"/><path d="M47 44q3-3 6 0"/></g><g class="ey"><circle cx="35" cy="45" r="5"/><circle cx="69" cy="45" r="5"/></g><path d="M38 70q12 10 24 0" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Freelance</span></a><a class="st" href="moneyflow-parrainage.html" data-k="parrainage"><i style="--c:#ffd84d"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g class="ey"><circle cx="34" cy="44" r="6"/></g><path d="M58 45q8-7 16 0" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 60h34q-3 20-17 20T33 60z"/></svg></i><span>Parrainage</span></a><a class="st" href="moneyflow-contenu.html" data-k="contenu"><i style="--c:#ff8f70"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g class="ey"><circle cx="32" cy="42" r="9"/><circle cx="68" cy="42" r="9"/></g><circle cx="35" cy="39" r="3" fill="#fff"/><circle cx="71" cy="39" r="3" fill="#fff"/><ellipse cx="50" cy="70" rx="10" ry="12"/></svg></i><span>Contenu</span></a><a class="st" href="moneyflow-revente.html" data-k="revente"><i style="--c:#7cc8ff"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g fill="#fff"><circle cx="34" cy="44" r="12"/><circle cx="66" cy="44" r="12"/></g><g class="ey"><circle cx="40" cy="45" r="6"/><circle cx="72" cy="45" r="6"/></g><path d="M40 71q14 5 24-6" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Revente</span></a><a class="st" href="moneyflow-jobs.html" data-k="jobs"><i style="--c:#ffa8d0"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g class="ey"><circle cx="34" cy="44" r="6"/><circle cx="66" cy="44" r="6"/></g><path d="M34 62h32" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 63h14v9a7 7 0 0 1-14 0z" fill="#ff5d73"/></svg></i><span>Jobs rapides</span></a><a class="st" href="moneyflow-article-9.html" data-k="ugc"><i style="--c:#cdbcff"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g class="ey"><path d="M33 54c-16-11-9-21-3-19q3 1 3 4 0-3 3-4c6-2 13 8-3 19zM67 54c-16-11-9-21-3-19q3 1 3 4 0-3 3-4c6-2 13 8-3 19z"/></g><path d="M36 67q14 14 28 0" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Vidéos UGC</span></a><a class="st" href="moneyflow-ia.html" data-k="ia"><i style="--c:#c8f169"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g class="ey"><rect x="26" y="37" width="15" height="15" rx="3"/><rect x="59" y="37" width="15" height="15" rx="3"/></g><path d="M36 70h28" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 22v-9" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="11" r="5"/></svg></i><span>Services IA</span></a><a class="st" href="moneyflow-trading.html" data-k="trading"><i style="--c:#ffb054"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g class="ey"><circle cx="34" cy="48" r="6"/><circle cx="66" cy="48" r="6"/></g><path d="M24 35l14-6M76 35l-14-6" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 73l7-6 7 6 7-6 7 6 7-6" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M84 40q9 13 0 17-9-4 0-17z" fill="#fff"/></svg></i><span>Trading</span></a></div>
-
   <div class="hero">
     <div>
-      <h1>Gagner de l'argent, <em>sans bluff.</em></h1>
-      <p class="lead">Pas de Lambo louée à l'heure. Juste des méthodes expliquées simplement, avec leurs galères.</p>
+      <h1>Trouve ta méthode pour gagner plus, <em>sans bluff.</em></h1>
+      <p class="lead">Deux questions, une réponse. Gratuit, sans inscription, et sans Lambo louée à l'heure.</p>
     </div>
     <div class="pick" id="pick">
-      <fieldset><legend>Ton temps par jour</legend><div class="seg"><label><input type="radio" name="t" value="0"><span>Moins d'1 h</span></label><label><input type="radio" name="t" value="1" checked><span>1 à 3 h</span></label><label><input type="radio" name="t" value="2"><span>Plus de 3 h</span></label></div></fieldset>
-      <fieldset><legend>Ton budget de départ</legend><div class="seg"><label><input type="radio" name="b" value="0" checked><span>0&nbsp;€</span></label><label><input type="radio" name="b" value="1"><span>1 à 100&nbsp;€</span></label><label><input type="radio" name="b" value="2"><span>Plus de 100&nbsp;€</span></label></div></fieldset>
-      <div id="pick-out" aria-live="polite"><a class="top1" style="--c:#3ddc97" href="moneyflow-freelance.html"><div><small>Commence par</small><strong>Freelance</strong><p>Tu sais faire un truc ? Quelqu'un en a besoin.</p></div><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g fill="none" stroke="#14161a" stroke-width="5"><circle cx="33" cy="45" r="14"/><circle cx="67" cy="45" r="14"/><path d="M47 44q3-3 6 0"/></g><g class="ey"><circle cx="35" cy="45" r="5"/><circle cx="69" cy="45" r="5"/></g><path d="M38 70q12 10 24 0" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="also"><a href="moneyflow-article-9.html">Vidéos UGC</a><a href="moneyflow-contenu.html">Création de contenu</a></div></div>
+      <fieldset><legend>1. Ton temps par jour</legend><div class="seg"><label><input type="radio" name="t" value="0"><span>Moins d'1 h</span></label><label><input type="radio" name="t" value="1" checked><span>1 à 3 h</span></label><label><input type="radio" name="t" value="2"><span>Plus de 3 h</span></label></div></fieldset>
+      <fieldset><legend>2. Ton budget de départ</legend><div class="seg"><label><input type="radio" name="b" value="0" checked><span>0&nbsp;€</span></label><label><input type="radio" name="b" value="1"><span>1 à 100&nbsp;€</span></label><label><input type="radio" name="b" value="2"><span>Plus de 100&nbsp;€</span></label></div></fieldset>
+      <div id="pick-out" aria-live="polite"><a class="top1" style="--c:#bfdcc4" href="moneyflow-freelance.html"><div><small>Commence par</small><strong>Freelance</strong><p>Tu sais faire un truc ? Quelqu'un en a besoin.</p></div><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#25231d"><g fill="none" stroke="#25231d" stroke-width="5"><circle cx="33" cy="45" r="14"/><circle cx="67" cy="45" r="14"/><path d="M47 44q3-3 6 0"/></g><g class="ey"><circle cx="35" cy="45" r="5"/><circle cx="69" cy="45" r="5"/></g><path d="M38 70q12 10 24 0" fill="none" stroke="#25231d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><b class="btn btn-ink">Voir le guide gratuit</b></a><p class="or">Ou bien : <a href="moneyflow-article-9.html">Vidéos UGC</a> et <a href="moneyflow-contenu.html">Création de contenu</a></p></div>
     </div>
   </div>
 
-  <section>
-    <div class="head"><h2>À lire aux toilettes</h2><a href="moneyflow-blog.html">Tous les articles</a></div>
-    <div class="feed"><a class="post" href="moneyflow-article-contenu.html"><img src="assets/photos/1519389950473-47ba0277781c-1000.jpg" alt="Équipe travaillant sur ordinateurs" loading="lazy"><div><span>Contenu · 7 min</span><h3>Créateur de contenu : ce qui se passe vraiment les premiers mois</h3></div></a><a class="post" href="moneyflow-article-2.html"><img src="assets/photos/1542291026-7eec264c27ff-600.jpg" alt="Basket rouge" loading="lazy"><div><span>Revente · 9 min</span><h3>Revendre des sneakers : marges réelles après frais</h3></div></a><a class="post" href="moneyflow-article-parrainage.html"><img src="assets/photos/1556656793-08538906a9f8-600.jpg" alt="Téléphones posés à plat" loading="lazy"><div><span>Parrainage · 5 min</span><h3>Le parrainage d'applis : ce qu'on peut réellement en tirer</h3></div></a><a class="post" href="moneyflow-article-9.html"><img src="assets/photos/1492691527719-9d1e07e534b4-600.jpg" alt="Appareil photo en main" loading="lazy"><div><span>UGC · 6 min</span><h3>UGC : être payé pour des vidéos sans avoir d'audience</h3></div></a></div>
+  <section id="methodes">
+    <h2>Fais connaissance</h2>
+    <p class="sub">Chaque méthode se présente en 3 phrases. Touche une tête.</p>
+    <div class="sts"><a class="st" href="moneyflow-freelance.html" data-k="freelance" style="--c:#bfdcc4"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#25231d"><g fill="none" stroke="#25231d" stroke-width="5"><circle cx="33" cy="45" r="14"/><circle cx="67" cy="45" r="14"/><path d="M47 44q3-3 6 0"/></g><g class="ey"><circle cx="35" cy="45" r="5"/><circle cx="69" cy="45" r="5"/></g><path d="M38 70q12 10 24 0" fill="none" stroke="#25231d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Freelance</span></a><a class="st" href="moneyflow-parrainage.html" data-k="parrainage" style="--c:#f1dc9a"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#25231d"><g class="ey"><circle cx="34" cy="44" r="6"/></g><path d="M58 45q8-7 16 0" fill="none" stroke="#25231d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 60h34q-3 20-17 20T33 60z"/></svg><span>Parrainage</span></a><a class="st" href="moneyflow-contenu.html" data-k="contenu" style="--c:#efc1ab"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#25231d"><g class="ey"><circle cx="32" cy="42" r="9"/><circle cx="68" cy="42" r="9"/></g><circle cx="35" cy="39" r="3" fill="#fff"/><circle cx="71" cy="39" r="3" fill="#fff"/><ellipse cx="50" cy="70" rx="10" ry="12"/></svg><span>Contenu</span></a><a class="st" href="moneyflow-revente.html" data-k="revente" style="--c:#bcd6e2"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#25231d"><g fill="#fff"><circle cx="34" cy="44" r="12"/><circle cx="66" cy="44" r="12"/></g><g class="ey"><circle cx="40" cy="45" r="6"/><circle cx="72" cy="45" r="6"/></g><path d="M40 71q14 5 24-6" fill="none" stroke="#25231d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Revente</span></a><a class="st" href="moneyflow-jobs.html" data-k="jobs" style="--c:#eac6cd"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#25231d"><g class="ey"><circle cx="34" cy="44" r="6"/><circle cx="66" cy="44" r="6"/></g><path d="M34 62h32" fill="none" stroke="#25231d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 63h14v9a7 7 0 0 1-14 0z" fill="#d9606e"/></svg><span>Jobs rapides</span></a><a class="st" href="moneyflow-article-9.html" data-k="ugc" style="--c:#d3cbe6"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#25231d"><g class="ey"><path d="M33 54c-16-11-9-21-3-19q3 1 3 4 0-3 3-4c6-2 13 8-3 19zM67 54c-16-11-9-21-3-19q3 1 3 4 0-3 3-4c6-2 13 8-3 19z"/></g><path d="M36 67q14 14 28 0" fill="none" stroke="#25231d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Vidéos UGC</span></a><a class="st" href="moneyflow-ia.html" data-k="ia" style="--c:#d5dfae"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#25231d"><g class="ey"><rect x="26" y="37" width="15" height="15" rx="3"/><rect x="59" y="37" width="15" height="15" rx="3"/></g><path d="M36 70h28" fill="none" stroke="#25231d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 22v-9" fill="none" stroke="#25231d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="11" r="5"/></svg><span>Services IA</span></a><a class="st" href="moneyflow-trading.html" data-k="trading" style="--c:#ecc894"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#25231d"><g class="ey"><circle cx="34" cy="48" r="6"/><circle cx="66" cy="48" r="6"/></g><path d="M24 35l14-6M76 35l-14-6" fill="none" stroke="#25231d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 73l7-6 7 6 7-6 7 6 7-6" fill="none" stroke="#25231d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M84 40q9 13 0 17-9-4 0-17z" fill="#fff"/></svg><span>Trading</span></a></div>
+    <details class="plus"><summary>Voir les autres méthodes</summary><div class="others"><a href="moneyflow-affiliation.html">Affiliation</a><a href="moneyflow-dropshipping.html">Dropshipping</a><a href="moneyflow-pod.html">Print on demand</a><a href="moneyflow-numerique.html">Produits numériques</a><a href="moneyflow-local.html">Services locaux</a><a href="moneyflow-investissement-alt.html">Investissement alternatif</a></div></details>
   </section>
 
-  <section id="methodes">
-    <div class="head"><h2>Choisis ta galère préférée</h2><a href="moneyflow-quiz.html">Faire le quiz</a></div>
-    <div class="ms"><a class="m big" style="--c:#3ddc97" href="moneyflow-freelance.html"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g fill="none" stroke="#14161a" stroke-width="5"><circle cx="33" cy="45" r="14"/><circle cx="67" cy="45" r="14"/><path d="M47 44q3-3 6 0"/></g><g class="ey"><circle cx="35" cy="45" r="5"/><circle cx="69" cy="45" r="5"/></g><path d="M38 70q12 10 24 0" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Freelance</h3><p>Le plus fiable si tu as une compétence à vendre. Il faudra juste parler à des gens.</p><b>Démarrage : 1 à 4 semaines</b></a><a class="m " style="--c:#ffd84d" href="moneyflow-parrainage.html"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g class="ey"><circle cx="34" cy="44" r="6"/></g><path d="M58 45q8-7 16 0" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 60h34q-3 20-17 20T33 60z"/></svg><h3>Parrainage</h3><p>Un appoint sympa. Pas de quoi quitter ton job avec une chaise qui tourne.</p></a><a class="m " style="--c:#ff8f70" href="moneyflow-contenu.html"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g class="ey"><circle cx="32" cy="42" r="9"/><circle cx="68" cy="42" r="9"/></g><circle cx="35" cy="39" r="3" fill="#fff"/><circle cx="71" cy="39" r="3" fill="#fff"/><ellipse cx="50" cy="70" rx="10" ry="12"/></svg><h3>Contenu</h3><p>Peut devenir régulier. Après plusieurs mois à parler tout seul.</p></a><a class="m " style="--c:#7cc8ff" href="moneyflow-revente.html"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g fill="#fff"><circle cx="34" cy="44" r="12"/><circle cx="66" cy="44" r="12"/></g><g class="ey"><circle cx="40" cy="45" r="6"/><circle cx="72" cy="45" r="6"/></g><path d="M40 71q14 5 24-6" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Revente</h3><p>Marges variables. Commence petit, ton couloir te remerciera.</p></a><a class="m " style="--c:#ffb054" href="moneyflow-trading.html"><svg class="face" viewBox="0 0 100 100" aria-hidden="true" fill="#14161a"><g class="ey"><circle cx="34" cy="48" r="6"/><circle cx="66" cy="48" r="6"/></g><path d="M24 35l14-6M76 35l-14-6" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 73l7-6 7 6 7-6 7 6 7-6" fill="none" stroke="#14161a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M84 40q9 13 0 17-9-4 0-17z" fill="#fff"/></svg><h3>Trading</h3><p>Tu peux tout perdre. Commence par lire les risques.</p></a></div>
-    <div class="others"><a href="moneyflow-ia.html">Services IA</a><a href="moneyflow-jobs.html">Jobs rapides</a><a href="moneyflow-affiliation.html">Affiliation</a><a href="moneyflow-dropshipping.html">Dropshipping</a><a href="moneyflow-pod.html">Print on demand</a><a href="moneyflow-numerique.html">Produits numériques</a><a href="moneyflow-local.html">Services locaux</a><a href="moneyflow-investissement-alt.html">Investissement alternatif</a></div>
+  <section>
+    <h2>Nos trois règles</h2>
+    <div class="why"><div><strong>Les risques d'abord</strong><p>Tu sais où tu mets les pieds avant de te lancer.</p></div><div><strong>Aucun gain promis</strong><p>Même pas un petit. Même si tu demandes gentiment.</p></div><div><strong>Liens affiliés signalés</strong><p>Si on touche une commission, c'est écrit.</p></div></div>
+  </section>
+
+  <section>
+    <div class="head"><h2>À lire dans le métro</h2><a href="moneyflow-blog.html">Tous les articles</a></div>
+    <div class="feed"><a class="post" href="moneyflow-article-contenu.html"><img src="assets/photos/1519389950473-47ba0277781c-1000.jpg" alt="Équipe travaillant sur ordinateurs" loading="lazy"><div><span>Contenu · 7 min</span><h3>Créateur de contenu : ce qui se passe vraiment les premiers mois</h3></div></a><a class="post" href="moneyflow-article-2.html"><img src="assets/photos/1542291026-7eec264c27ff-600.jpg" alt="Basket rouge" loading="lazy"><div><span>Revente · 9 min</span><h3>Revendre des sneakers : marges réelles après frais</h3></div></a><a class="post" href="moneyflow-article-parrainage.html"><img src="assets/photos/1556656793-08538906a9f8-600.jpg" alt="Téléphones posés à plat" loading="lazy"><div><span>Parrainage · 5 min</span><h3>Le parrainage d'applis : ce qu'on peut réellement en tirer</h3></div></a><a class="post" href="moneyflow-article-9.html"><img src="assets/photos/1492691527719-9d1e07e534b4-600.jpg" alt="Appareil photo en main" loading="lazy"><div><span>UGC · 6 min</span><h3>UGC : être payé pour des vidéos sans avoir d'audience</h3></div></a></div>
   </section>
 
   <div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2547384326242565" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
 
   <section>
     <div class="duo">
-      <div class="box"><h2>On lit les petites lignes à ta place</h2><ul><li>Les risques passent avant les avantages.</li><li>Les liens affiliés sont signalés.</li><li>Aucun gain promis. Même pas un petit.</li></ul></div>
+      <div class="box faq"><h2>Tes questions</h2><details><summary>C'est gratuit ?</summary><p>Oui. Tous les guides se lisent sans payer et sans créer de compte.</p></details><details><summary>Par quoi commencer sans argent&nbsp;?</summary><p>Par une méthode qui ne demande rien à avancer : le freelance si tu as une compétence, sinon le parrainage ou les jobs rapides.</p></details><details><summary>Combien je peux gagner ?</summary><p>Ça dépend de ton temps, de ta méthode et de ta régularité. On ne promet aucun montant, et tu peux te méfier de ceux qui le font.</p></details><details><summary>Comment MoneyFlow gagne de l'argent&nbsp;?</summary><p>Avec la publicité et des liens affiliés, toujours signalés. Si tu t'inscris par un de ces liens, on peut toucher une commission, sans surcoût pour toi.</p></details></div>
       <div class="box"><h2>Nos outils</h2>
         <div class="tool"><div><strong>Revolut</strong><span>Pour séparer tes sous perso du reste.</span></div><a class="btn btn-ghost" href="https://revolut.com/referral/?referral-code=ryadhnih1!MAR1-26-VR-FR&amp;geo-redirect" rel="sponsored noopener" target="_blank">Découvrir</a></div>
         <div class="tool"><div><strong>Freecash</strong><span>Micro-tâches et sondages. Gains modestes.</span></div><a class="btn btn-ghost" href="https://freecash.com/r/2HHVXY" rel="sponsored noopener" target="_blank">Découvrir</a></div>
@@ -240,30 +239,31 @@ footer .fl{display:flex;gap:20px;flex-wrap:wrap}
   </section>
 
   <section>
-    <div class="news"><div><h2>Un mail par semaine. Promis, pas douze.</h2><p>Une méthode expliquée, ses risques, et salut.</p></div>
+    <div class="news"><div><h2>On reste en contact&nbsp;?</h2><p>Les opportunités de la semaine, gratuites. Tu pars quand tu veux.</p></div>
     <div class="news-box"><form class="mf-news" hidden>
 <label for="nl-email">Ton adresse e-mail</label>
 <div class="row"><input id="nl-email" name="email" type="email" required autocomplete="email" placeholder="toi@exemple.fr"><button type="submit">M'inscrire</button></div>
 <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label class="ok"><input name="consent" type="checkbox" required><span>J'accepte de recevoir la newsletter. Désinscription à tout moment. <a href="moneyflow-mentions-legales.html#newsletter">Mes données</a></span></label>
 <p class="msg" role="status"></p>
-</form><a data-news-fallback class="btn btn-ink" href="moneyflow-newsletter.html">En savoir plus</a></div></div>
+</form><a data-news-fallback class="btn btn-ink" href="https://t.me/+zNb_zWH1geI2NDlk" target="_blank" rel="noopener">Rejoindre le Telegram</a></div></div>
   </section>
 </main>
 
-<dialog id="sv" aria-label="Story"><div class="sv"><div class="bars"><i></i><i></i><i></i></div><header><span id="sv-t"></span><button class="x" type="button">Fermer</button></header><div class="big" id="sv-f"></div><p class="say" id="sv-s" aria-live="polite"></p><a class="btn btn-ink go" id="sv-g">Lire le guide</a><button class="zone l" type="button" aria-label="Précédent"></button><button class="zone r" type="button" aria-label="Suivant"></button></div></dialog>
+<dialog id="sv" aria-label="Story"><div class="sv"><div class="bars"><i></i><i></i><i></i></div><header><span id="sv-t"></span><button class="x" type="button">Fermer</button></header><div class="big" id="sv-f"></div><p class="say" id="sv-s" aria-live="polite"></p><a class="btn btn-ink go" id="sv-g">Voir le guide gratuit</a><button class="zone l" type="button" aria-label="Précédent"></button><button class="zone r" type="button" aria-label="Suivant"></button></div></dialog>
 <script>
 (function(){
-var F={"freelance": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#14161a\"><g fill=\"none\" stroke=\"#14161a\" stroke-width=\"5\"><circle cx=\"33\" cy=\"45\" r=\"14\"/><circle cx=\"67\" cy=\"45\" r=\"14\"/><path d=\"M47 44q3-3 6 0\"/></g><g class=\"ey\"><circle cx=\"35\" cy=\"45\" r=\"5\"/><circle cx=\"69\" cy=\"45\" r=\"5\"/></g><path d=\"M38 70q12 10 24 0\" fill=\"none\" stroke=\"#14161a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>", "parrainage": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#14161a\"><g class=\"ey\"><circle cx=\"34\" cy=\"44\" r=\"6\"/></g><path d=\"M58 45q8-7 16 0\" fill=\"none\" stroke=\"#14161a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33 60h34q-3 20-17 20T33 60z\"/></svg>", "contenu": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#14161a\"><g class=\"ey\"><circle cx=\"32\" cy=\"42\" r=\"9\"/><circle cx=\"68\" cy=\"42\" r=\"9\"/></g><circle cx=\"35\" cy=\"39\" r=\"3\" fill=\"#fff\"/><circle cx=\"71\" cy=\"39\" r=\"3\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"70\" rx=\"10\" ry=\"12\"/></svg>", "revente": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#14161a\"><g fill=\"#fff\"><circle cx=\"34\" cy=\"44\" r=\"12\"/><circle cx=\"66\" cy=\"44\" r=\"12\"/></g><g class=\"ey\"><circle cx=\"40\" cy=\"45\" r=\"6\"/><circle cx=\"72\" cy=\"45\" r=\"6\"/></g><path d=\"M40 71q14 5 24-6\" fill=\"none\" stroke=\"#14161a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>", "trading": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#14161a\"><g class=\"ey\"><circle cx=\"34\" cy=\"48\" r=\"6\"/><circle cx=\"66\" cy=\"48\" r=\"6\"/></g><path d=\"M24 35l14-6M76 35l-14-6\" fill=\"none\" stroke=\"#14161a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M32 73l7-6 7 6 7-6 7 6 7-6\" fill=\"none\" stroke=\"#14161a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M84 40q9 13 0 17-9-4 0-17z\" fill=\"#fff\"/></svg>", "ia": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#14161a\"><g class=\"ey\"><rect x=\"26\" y=\"37\" width=\"15\" height=\"15\" rx=\"3\"/><rect x=\"59\" y=\"37\" width=\"15\" height=\"15\" rx=\"3\"/></g><path d=\"M36 70h28\" fill=\"none\" stroke=\"#14161a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 22v-9\" fill=\"none\" stroke=\"#14161a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"50\" cy=\"11\" r=\"5\"/></svg>", "jobs": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#14161a\"><g class=\"ey\"><circle cx=\"34\" cy=\"44\" r=\"6\"/><circle cx=\"66\" cy=\"44\" r=\"6\"/></g><path d=\"M34 62h32\" fill=\"none\" stroke=\"#14161a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 63h14v9a7 7 0 0 1-14 0z\" fill=\"#ff5d73\"/></svg>", "ugc": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#14161a\"><g class=\"ey\"><path d=\"M33 54c-16-11-9-21-3-19q3 1 3 4 0-3 3-4c6-2 13 8-3 19zM67 54c-16-11-9-21-3-19q3 1 3 4 0-3 3-4c6-2 13 8-3 19z\"/></g><path d=\"M36 67q14 14 28 0\" fill=\"none\" stroke=\"#14161a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"},G={"parrainage": ["Parrainage", "moneyflow-parrainage.html", "Un appoint. Tata Martine peut être filleule.", "#ffd84d", "parrainage"], "jobs": ["Jobs rapides", "moneyflow-jobs.html", "Payé à la mission, sans rien avancer.", "#ffa8d0", "jobs"], "affiliation": ["Affiliation", "moneyflow-affiliation.html", "Peu de temps par jour, mais il faut être patient.", "#ffd84d", "parrainage"], "vinted": ["Vider ton placard", "moneyflow-article-12.html", "Ce pull de 2019 ne reviendra pas. Vends-le.", "#7cc8ff", "revente"], "numerique": ["Produits numériques", "moneyflow-numerique.html", "Un gros effort au départ, puis de l'entretien.", "#c8f169", "ia"], "revente": ["Achat-revente", "moneyflow-revente.html", "À tester sur une petite somme. Vraiment petite.", "#7cc8ff", "revente"], "pod": ["Print on demand", "moneyflow-pod.html", "Pas de stock. Mais il faut trouver des clients.", "#ff8f70", "contenu"], "freelance": ["Freelance", "moneyflow-freelance.html", "Tu sais faire un truc ? Quelqu'un en a besoin.", "#3ddc97", "freelance"], "ugc": ["Vidéos UGC", "moneyflow-article-9.html", "Payé pour des vidéos, même avec 12 abonnés.", "#cdbcff", "ugc"], "contenu": ["Création de contenu", "moneyflow-contenu.html", "Compte plusieurs mois avant les premiers revenus.", "#ff8f70", "contenu"], "local": ["Services locaux", "moneyflow-local.html", "Le voisin a une haie. Tu as des bras.", "#ffa8d0", "jobs"], "drop": ["Dropshipping", "moneyflow-dropshipping.html", "Budget pub à prévoir. Et tu peux le perdre.", "#ffb054", "trading"], "ia": ["Services IA", "moneyflow-ia.html", "Apprends l'outil avant de vendre la magie.", "#c8f169", "ia"]},M={"00": "parrainage jobs affiliation", "01": "vinted parrainage numerique", "02": "numerique revente pod", "10": "freelance ugc contenu", "11": "revente numerique pod", "12": "revente local drop", "20": "freelance ia contenu", "21": "local freelance revente", "22": "local freelance drop"},S={"freelance": [["Tu sais faire un truc que d'autres ne savent pas faire ? Félicitations, tu as un business.", "Le plus dur, ce n'est pas le travail. C'est d'écrire à des inconnus sans trembler.", "Le piège : baisser ton prix « juste pour cette fois ». Il n'y a jamais qu'une fois."], "#3ddc97"], "parrainage": [["Tu recommandes une appli, tu touches une prime. Si le filleul fait tout bien. Donc relis les conditions.", "Compte quelques primes ponctuelles. Pas un salaire, plutôt un resto.", "Le piège : spammer le groupe de famille. Tata Martine n'oubliera pas."], "#ffd84d"], "contenu": [["Tu postes. Personne ne regarde. Tu repostes. C'est normal, c'est le début.", "Compte plusieurs mois avant les premiers revenus. Oui, des mois. Avec un s.", "Le piège : acheter le micro à 300 € avant la première vidéo."], "#ff8f70"], "revente": [["Acheter moins cher, revendre plus cher. L'idée est simple. Les frais de port, un peu moins.", "Commence par ton placard. Ton stock de départ est déjà payé.", "Le piège : tomber amoureux de ton stock. Une paire invendue n'est pas une collection."], "#7cc8ff"], "jobs": [["Une mission, un paiement. Pas de tunnel de vente, pas de mindset.", "C'est du temps contre de l'argent. Idéal pour démarrer, fatigant pour durer.", "Le piège : payer pour travailler. Si on te demande des frais, pars en courant."], "#ffa8d0"], "ugc": [["Des marques paient pour des vidéos qui ont l'air vraies. Zéro abonné demandé.", "Il te faut un téléphone, de la lumière et l'envie de parler à une crème hydratante.", "Le piège : travailler gratuitement « pour la visibilité ». Ton loyer n'accepte pas la visibilité."], "#cdbcff"], "ia": [["Tu ne vends pas de l'IA. Tu vends du temps gagné à quelqu'un de débordé.", "Apprends l'outil d'abord. Le client remarque quand le robot a tout fait tout seul.", "Le piège : tout copier-coller sans relire. Le robot invente avec beaucoup d'assurance."], "#c8f169"], "trading": [["Tu peux perdre ton argent. On préfère le dire à la première slide.", "N'y mets jamais l'argent du loyer. Ni celui des courses. Ni celui de ta sœur.", "Le piège : le gars en costume qui promet des gains garantis. Garanti, c'est surtout pour lui."], "#ffb054"]};
+var F={"freelance": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#25231d\"><g fill=\"none\" stroke=\"#25231d\" stroke-width=\"5\"><circle cx=\"33\" cy=\"45\" r=\"14\"/><circle cx=\"67\" cy=\"45\" r=\"14\"/><path d=\"M47 44q3-3 6 0\"/></g><g class=\"ey\"><circle cx=\"35\" cy=\"45\" r=\"5\"/><circle cx=\"69\" cy=\"45\" r=\"5\"/></g><path d=\"M38 70q12 10 24 0\" fill=\"none\" stroke=\"#25231d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>", "parrainage": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#25231d\"><g class=\"ey\"><circle cx=\"34\" cy=\"44\" r=\"6\"/></g><path d=\"M58 45q8-7 16 0\" fill=\"none\" stroke=\"#25231d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M33 60h34q-3 20-17 20T33 60z\"/></svg>", "contenu": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#25231d\"><g class=\"ey\"><circle cx=\"32\" cy=\"42\" r=\"9\"/><circle cx=\"68\" cy=\"42\" r=\"9\"/></g><circle cx=\"35\" cy=\"39\" r=\"3\" fill=\"#fff\"/><circle cx=\"71\" cy=\"39\" r=\"3\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"70\" rx=\"10\" ry=\"12\"/></svg>", "revente": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#25231d\"><g fill=\"#fff\"><circle cx=\"34\" cy=\"44\" r=\"12\"/><circle cx=\"66\" cy=\"44\" r=\"12\"/></g><g class=\"ey\"><circle cx=\"40\" cy=\"45\" r=\"6\"/><circle cx=\"72\" cy=\"45\" r=\"6\"/></g><path d=\"M40 71q14 5 24-6\" fill=\"none\" stroke=\"#25231d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>", "trading": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#25231d\"><g class=\"ey\"><circle cx=\"34\" cy=\"48\" r=\"6\"/><circle cx=\"66\" cy=\"48\" r=\"6\"/></g><path d=\"M24 35l14-6M76 35l-14-6\" fill=\"none\" stroke=\"#25231d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M32 73l7-6 7 6 7-6 7 6 7-6\" fill=\"none\" stroke=\"#25231d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M84 40q9 13 0 17-9-4 0-17z\" fill=\"#fff\"/></svg>", "ia": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#25231d\"><g class=\"ey\"><rect x=\"26\" y=\"37\" width=\"15\" height=\"15\" rx=\"3\"/><rect x=\"59\" y=\"37\" width=\"15\" height=\"15\" rx=\"3\"/></g><path d=\"M36 70h28\" fill=\"none\" stroke=\"#25231d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 22v-9\" fill=\"none\" stroke=\"#25231d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"50\" cy=\"11\" r=\"5\"/></svg>", "jobs": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#25231d\"><g class=\"ey\"><circle cx=\"34\" cy=\"44\" r=\"6\"/><circle cx=\"66\" cy=\"44\" r=\"6\"/></g><path d=\"M34 62h32\" fill=\"none\" stroke=\"#25231d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 63h14v9a7 7 0 0 1-14 0z\" fill=\"#d9606e\"/></svg>", "ugc": "<svg class=\"face\" viewBox=\"0 0 100 100\" aria-hidden=\"true\" fill=\"#25231d\"><g class=\"ey\"><path d=\"M33 54c-16-11-9-21-3-19q3 1 3 4 0-3 3-4c6-2 13 8-3 19zM67 54c-16-11-9-21-3-19q3 1 3 4 0-3 3-4c6-2 13 8-3 19z\"/></g><path d=\"M36 67q14 14 28 0\" fill=\"none\" stroke=\"#25231d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"},G={"parrainage": ["Parrainage", "moneyflow-parrainage.html", "Un bonus simple à lancer. Même Tata Martine peut être filleule.", "#f1dc9a", "parrainage"], "jobs": ["Jobs rapides", "moneyflow-jobs.html", "Payé à la mission, sans rien avancer.", "#eac6cd", "jobs"], "affiliation": ["Affiliation", "moneyflow-affiliation.html", "Peu de temps par jour, mais il faut être patient.", "#f1dc9a", "parrainage"], "vinted": ["Vider ton placard", "moneyflow-article-12.html", "Ce pull de 2019 ne reviendra pas. Vends-le.", "#bcd6e2", "revente"], "numerique": ["Produits numériques", "moneyflow-numerique.html", "Un gros effort au départ, puis de l'entretien.", "#d5dfae", "ia"], "revente": ["Achat-revente", "moneyflow-revente.html", "À tester sur une petite somme. Vraiment petite.", "#bcd6e2", "revente"], "pod": ["Print on demand", "moneyflow-pod.html", "Tes idées sur des t-shirts, sans stock à gérer.", "#efc1ab", "contenu"], "freelance": ["Freelance", "moneyflow-freelance.html", "Tu sais faire un truc ? Quelqu'un en a besoin.", "#bfdcc4", "freelance"], "ugc": ["Vidéos UGC", "moneyflow-article-9.html", "Payé pour des vidéos, même avec 12 abonnés.", "#d3cbe6", "ugc"], "contenu": ["Création de contenu", "moneyflow-contenu.html", "Compte plusieurs mois. Ton téléphone suffit pour démarrer.", "#efc1ab", "contenu"], "local": ["Services locaux", "moneyflow-local.html", "Le voisin a une haie. Tu as des bras.", "#eac6cd", "jobs"], "drop": ["Dropshipping", "moneyflow-dropshipping.html", "Prévois un budget pub que tu peux te permettre de perdre.", "#ecc894", "trading"], "ia": ["Services IA", "moneyflow-ia.html", "Apprends l'outil avant de vendre la magie.", "#d5dfae", "ia"]},M={"00": "parrainage jobs affiliation", "01": "vinted parrainage numerique", "02": "numerique revente pod", "10": "freelance ugc contenu", "11": "revente numerique pod", "12": "revente local drop", "20": "freelance ia contenu", "21": "local freelance revente", "22": "local freelance drop"},S={"freelance": [["Tu sais faire un truc que d'autres ne savent pas faire ? Félicitations, tu as un business.", "Écris à 5 personnes cette semaine. La première fois fait trembler, la cinquième beaucoup moins.", "Le bon réflexe : fixe ton prix et garde-le. « Juste pour cette fois », ça n'existe pas."], "#bfdcc4"], "parrainage": [["Tu recommandes une appli que tu aimes. Si ton filleul remplit les conditions, tu touches une prime.", "C'est un bonus ponctuel. Parfait pour s'offrir un resto, pas un loyer.", "Le bon réflexe : en parler à ceux que ça intéresse vraiment. Tata Martine te remercie."], "#f1dc9a"], "contenu": [["Tu as un téléphone et un avis sur tout ? Tu as déjà le matériel.", "Donne-toi plusieurs mois avant les premiers revenus. Chaque vidéo t'apprend un truc.", "Le bon réflexe : publier d'abord, acheter le micro à 300 € ensuite."], "#efc1ab"], "revente": [["Acheter moins cher, revendre plus cher. Ton premier stock dort déjà dans ton placard.", "Compte les frais avant d'acheter : port, commission, emballage. Ta marge, c'est ce qui reste.", "Le bon réflexe : commencer petit. Une paire vendue vaut mieux que dix sous ton lit."], "#bcd6e2"], "jobs": [["Une mission, un paiement. Pas besoin d'avancer d'argent.", "Idéal pour démarrer vite et financer ton prochain projet.", "Le bon réflexe : ne jamais payer pour travailler. Si on te demande des frais, passe ton chemin."], "#eac6cd"], "ugc": [["Des marques paient pour des vidéos qui ont l'air vraies. Zéro abonné demandé.", "Il te faut un téléphone, de la lumière et l'envie de parler à une crème hydratante.", "Le bon réflexe : te faire payer. Ton loyer n'accepte pas la visibilité."], "#d3cbe6"], "ia": [["Tu ne vends pas de l'IA. Tu vends du temps gagné à quelqu'un de débordé.", "Choisis un seul outil et deviens bon dessus. Un client, un problème, une solution.", "Le bon réflexe : tout relire. Le robot se trompe avec beaucoup d'assurance."], "#d5dfae"], "trading": [["Ici, on peut perdre de l'argent. On te le dit en premier.", "Commence par apprendre, sans miser. N'y mets jamais l'argent du loyer.", "Le bon réflexe : fuir les gains garantis. Personne ne peut te les garantir."], "#ecc894"]};
 var $=function(i){return document.getElementById(i)},p=$('pick');
 function v(n){return p.querySelector('[name='+n+']:checked').value}
 function draw(){var a=M[v('t')+v('b')].split(' ').map(function(k){return G[k]}),x=a[0];
-  $('pick-out').innerHTML='<a class="top1" style="--c:'+x[3]+'" href="'+x[1]+'"><div><small>Commence par</small><strong>'+x[0]+'</strong><p>'+x[2]+'</p></div>'+F[x[4]]+'</a><div class="also">'+a.slice(1).map(function(y){return '<a href="'+y[1]+'">'+y[0]+'</a>'}).join('')+'</div>'}
-p.addEventListener('change',draw);draw();
+  $('pick-out').innerHTML='<a class="top1" style="--c:'+x[3]+'" href="'+x[1]+'"><div><small>Commence par</small><strong>'+x[0]+'</strong><p>'+x[2]+'</p></div>'+F[x[4]]+'<b class="btn btn-ink">Voir le guide gratuit</b></a><p class="or">Ou bien : '+a.slice(1).map(function(y){return '<a href="'+y[1]+'">'+y[0]+'</a>'}).join(' et ')+'</p>'}
+try{var q=JSON.parse(localStorage.getItem('mf_pick'));['t','b'].forEach(function(k){var e=q&&p.querySelector('[name='+k+'][value="'+q[k]+'"]');if(e)e.checked=true})}catch(e){}
+p.addEventListener('change',function(){draw();try{localStorage.setItem('mf_pick',JSON.stringify({t:v('t'),b:v('b')}))}catch(e){}});draw();
 var d=$('sv'),L=[].slice.call(document.querySelectorAll('.st')),seen={},n=0,i=0;
 try{seen=JSON.parse(localStorage.getItem('mf_seen'))||{}}catch(e){}
 function mark(){L.forEach(function(a){a.classList.toggle('seen',!!seen[a.dataset.k])})}
-function show(){var a=L[n],k=a.dataset.k;d.style.setProperty('--c',S[k][1]);$('sv-t').textContent=a.textContent;$('sv-f').innerHTML=F[k];$('sv-s').textContent=S[k][0][i];$('sv-g').href=a.href;
+function show(){var a=L[n],k=a.dataset.k;d.style.setProperty('--c',S[k][1]);$('sv-t').textContent=a.textContent.trim();$('sv-f').innerHTML=F[k];$('sv-s').textContent=S[k][0][i];$('sv-g').href=a.href;
   d.querySelectorAll('.bars i').forEach(function(b,j){b.className=j<=i?'on':''});
   if(i===2){seen[k]=1;mark();try{localStorage.setItem('mf_seen',JSON.stringify(seen))}catch(e){}}}
 function next(){if(i<2)i++;else if(n<L.length-1){n++;i=0}else return d.close();show()}
@@ -279,7 +279,7 @@ mark();
 <footer>
   <div class="wrap">
     <div>© 2026 MoneyFlow · Contenu informatif, pas un conseil financier.</div>
-    <div class="fl"><a href="moneyflow-mentions-legales.html">Mentions légales</a><a href="moneyflow-blog.html">Blog</a><a href="https://discord.gg/p5t4xSYQ" target="_blank" rel="noopener">Discord</a><a href="https://t.me/+zNb_zWH1geI2NDlk" target="_blank" rel="noopener">Telegram</a></div>
+    <div class="fl"><a href="moneyflow-commencer-ici.html">Première visite</a><a href="moneyflow-quiz.html">Quiz</a><a href="moneyflow-mentions-legales.html">Mentions légales</a><a href="moneyflow-blog.html">Blog</a><a href="https://discord.gg/p5t4xSYQ" target="_blank" rel="noopener">Discord</a><a href="https://t.me/+zNb_zWH1geI2NDlk" target="_blank" rel="noopener">Telegram</a></div>
   </div>
 </footer>
 

@@ -1,6 +1,6 @@
 /* MONEYFLOW — socle commun à toutes les pages : police locale, menu mobile, pubs, formulaire. */
 @font-face{font-family:Inter;src:url(fonts/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:Gabarito;src:url(fonts/gabarito-latin.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/serif-latin.woff2) format("woff2");font-weight:200 900;font-display:swap}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 html{scroll-padding-top:80px}
 
@@ -48,9 +48,9 @@ ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}
 .offres .offre-validity{margin-top:12px}
 
 /* Style commun : titres ronds, surfaces douces */
-:root{--surface:#17191f;--surface-2:#20232b}
-[data-theme="light"]{--bg:#f4f4f1;--surface:#ffffff;--surface-2:#eaeae5}
-h1,h2,h3,.mf-logo,.logo,.ebook-title,.cta-title,.result-profile-name,.result-method-name{font-family:Gabarito,Inter,sans-serif!important;font-weight:700!important;letter-spacing:-.015em!important}
+:root{--bg:#23221e;--surface:#2e2d28;--surface-2:#3a3933;--border:#45433c;--text:#f3f0e6;--muted:#b9b5a7;--accent:#7fd3a8;--accent-ink:#17251d;--warn:#e9b566}
+[data-theme="light"]{--bg:#f6f3ea;--surface:#fdfcf7;--surface-2:#ece7da;--border:#ddd7c7;--text:#25231d;--muted:#676255;--accent:#0b7350;--accent-ink:#fff;--warn:#8f5205}
+h1,h2,h3,.mf-logo,.logo,.ebook-title,.cta-title,.result-profile-name,.result-method-name{font-family:"Source Serif 4",Georgia,serif!important;font-weight:500!important;letter-spacing:-.02em!important}
 .wrapper h1{font-size:clamp(36px,6vw,54px);line-height:1.04}
 .mf-logo span,.logo span{border-radius:50%!important;width:14px!important;height:14px!important}
 .mf-nav,nav{border-bottom:0!important}
