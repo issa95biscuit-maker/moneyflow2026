@@ -1,0 +1,52 @@
+/* MONEYFLOW — design de juin 2026, remis au propre. Chargé en dernier. */
+@font-face{font-family:Inter;src:url(fonts/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root,[data-theme]{color-scheme:dark;--bg:#060608;--surface:#0e0e18;--surface-2:#191926;--border:#232338;--text:#f2f0ff;--muted:#a09eb4;--accent:#00ff87;--accent-ink:#00170c;--warn:#ffb340;--ink:#f2f0ff;--hl:#003d22;--hlw:#4a2a00;--hlt:#fff;--g:#00ff87;--p:#ff4d8d;--b:#2dfff0;--y:#ffe500;--v:#b98aff}
+body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(420px 380px at 100% 0,rgba(0,255,135,.11),transparent 70%),radial-gradient(360px 420px at 0 620px,rgba(255,45,120,.07),transparent 70%),var(--bg)!important;background-attachment:scroll}
+h1,h2,h3,.mf-logo,.logo,.ebook-title,.cta-title,.result-profile-name,.result-method-name,.wrapper .mf-deck li p{font-family:Inter,system-ui,sans-serif!important;font-weight:800!important;letter-spacing:-.03em!important}
+.wrapper h1,.wrapper .article-title,.wrapper .hero h1,.ebook-title{font-size:clamp(30px,8.6vw,48px)!important;line-height:1.06!important}
+
+/* Barre du haut */
+.mf-nav,nav.top{position:sticky;top:0;z-index:20;background:#07070b!important;border-bottom:1px solid var(--border)!important}
+.logo,.mf-logo{font-size:18px!important;display:flex;align-items:center;gap:9px!important;white-space:nowrap}
+.logo i,.mf-logo i{width:30px;height:30px;border-radius:9px;background:var(--g);display:grid;place-items:center;font-style:normal;font-size:15px}
+.logo em,.mf-logo em{font-style:normal;color:var(--g)}
+.pill{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:12px;background:var(--g);color:var(--accent-ink);font-weight:800;font-size:13px}
+.mf-links a:hover,.links a:hover{color:var(--g)}
+
+/* Barre d'appli en bas */
+.tabs{display:none}
+@media(max-width:860px){
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .tabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#09090e;border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom)}
+  .tabs a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:68px;font-size:12px;font-weight:600;color:var(--muted)}
+  .tabs i{font-style:normal;font-size:21px;line-height:1;transition:transform .15s}
+  .tabs a:active i{transform:scale(.86)}
+  .tabs a.on{color:var(--g)}
+  .tabs a.on i{transform:translateY(-2px)}
+}
+
+/* Boutons */
+.btn,.btn-main,.btn-cta,.btn-g,.btn-plan,.btn-plan-main,.btn-free,.btn-buy,.btn-t,.btn-preview,.btn-subscribe,.cta-btn,.btn-start,.btn-next,.btn-cta-result,.offre-btn,.filter-btn,.share-btn,.mf-key button,.mf-deck button,.mf-news button,.gate-btn{border-radius:14px!important}
+.btn-main:not(.tg),.btn-subscribe,.btn-g,.cta-btn,.mf-deck .nx,.mf-key button,.mf-news button{background:var(--g)!important;color:var(--accent-ink)!important}
+.mf-deck .nx{box-shadow:0 0 28px rgba(0,255,135,.28)}
+.mf-deck .say{background:transparent!important;border:1px solid var(--border)!important;color:var(--text)!important}
+
+/* Guides en cartes */
+.mf-deck li{background:color-mix(in srgb,var(--c) 9%,var(--surface))!important;border:1px solid color-mix(in srgb,var(--c) 38%,transparent);color:var(--text);border-radius:20px}
+.mf-deck .em{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font-size:32px;background:color-mix(in srgb,var(--c) 16%,transparent);margin:0 0 auto}
+.mf-deck li.w{--c:#ffb340}
+.mf-deck li.a{background:var(--g)!important;color:var(--accent-ink);border-color:var(--g)}
+.mf-deck li.a .em{background:var(--accent-ink)}
+.mf-deck small{color:var(--c);opacity:1}
+.mf-deck li.a small{color:inherit}
+.mf-deck .ok,.mf-deck .ok.on{background:var(--accent-ink)!important;color:var(--g)!important}
+.wrapper .mf-deck li p{font-size:25px;line-height:1.2}
+.mf-full>summary,.mf-key{border-radius:16px;border:1px solid var(--border)}
+.mf-full>summary::after{color:var(--g)}
+mark{color:#7dffc0}mark.w{color:#ffd19a}
+mark strong,strong mark,.mf-fast .wrapper mark:not(.w){color:#7dffc0}.mf-fast .wrapper mark.w{color:#ffd19a}
+.featured-badge{color:var(--g)}
+.hero-sub{color:var(--muted)}
+.update-badge{margin-bottom:12px}
+h1,h2,h3{overflow-wrap:break-word}
+@media(max-width:360px){.wrapper h1{font-size:28px!important}}
