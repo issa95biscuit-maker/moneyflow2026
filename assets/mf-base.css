@@ -1,0 +1,47 @@
+/* MONEYFLOW — socle commun à toutes les pages : police locale, menu mobile, pubs, formulaire. */
+@font-face{font-family:Inter;src:url(fonts/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+html{scroll-padding-top:80px}
+
+/* Menu mobile (sans JavaScript) */
+.mf-menu{display:none}
+.mf-menu summary{list-style:none;cursor:pointer;min-height:44px;padding:0 14px;border:1px solid var(--border);border-radius:8px;font-size:14px;font-weight:600;display:flex;align-items:center}
+.mf-menu summary::-webkit-details-marker{display:none}
+.mf-menu[open] summary{background:var(--surface-2)}
+.mf-panel{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:8px 24px 16px;max-height:calc(100vh - 64px);overflow:auto}
+.mf-panel a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid var(--border);font-size:16px;font-weight:600}
+.mf-panel a:last-child{border-bottom:0}
+@media(max-width:860px){
+  .links,.mf-links{display:none!important}
+  .mf-menu{display:block}
+  .toggle,.mf-toggle{margin-left:auto;margin-right:8px;min-width:44px;min-height:44px;align-items:center;justify-content:center}
+}
+
+/* Une pub non servie ne laisse plus de trou */
+ins.adsbygoogle:not([data-ad-status="filled"]){min-height:0!important;margin-top:0!important;margin-bottom:0!important}
+ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}
+
+/* Inscription newsletter */
+.mf-news[hidden],[data-news-fallback][hidden]{display:none!important}
+.mf-news{display:block;max-width:520px;width:100%}
+.mf-news label{display:block;font-size:14px;font-weight:600;margin-bottom:8px}
+.mf-news .row{display:flex;gap:8px}
+.mf-news input[type=email]{flex:1;min-width:0;min-height:48px;padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text);font:inherit;font-size:16px}
+.mf-news button{min-height:48px;padding:12px 20px;border:0;border-radius:8px;background:var(--accent);color:var(--accent-ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.mf-news button:disabled{opacity:.6;cursor:wait}
+.mf-news .ok{display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:400;color:var(--muted);margin:12px 0 0;line-height:1.5}
+.mf-news .ok input{margin-top:3px;width:18px;height:18px;flex-shrink:0;accent-color:var(--accent)}
+.mf-news .ok a{text-decoration:underline}
+.mf-news .hp{position:absolute;left:-9999px}
+.mf-news .msg{font-size:15px;margin:12px 0 0}
+.mf-news .msg.err{color:var(--warn)}
+@media(max-width:480px){.mf-news .row{flex-direction:column}}
+
+/* Comparatif : toutes les cartes au même format */
+.offres .offre-card{display:block;border:1px solid var(--border);border-radius:12px;padding:20px;background:var(--surface)}
+.offres .offre-card.hidden{display:none}
+.offres .offre-header{display:block;margin:8px 0}
+.offres .offre-logo{display:none}
+.offres .offre-name{font-weight:600;font-size:18px}
+.offres .offre-cat,.offres .offre-validity{font-size:13px;color:var(--muted)}
+.offres .offre-validity{margin-top:12px}

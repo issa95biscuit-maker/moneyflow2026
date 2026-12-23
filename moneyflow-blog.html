@@ -66,17 +66,18 @@
   ]
 }
 </script>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <link href="assets/mf2.css" rel="stylesheet"/>
 <script defer="" src="assets/mf2.js"></script>
 <link href="assets/mark.svg" rel="icon" type="image/svg+xml"/>
-<script>try{if(localStorage.getItem('mf_theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script></head>
+<script>try{if(localStorage.getItem('mf_theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script><link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/mf-base.css">
+</head>
 <body><svg height="0" style="position:absolute" width="0"><symbol id="i-moon" viewbox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"></path></symbol></svg>
 <nav class="mf-nav"><div class="in">
 <a class="mf-logo" href="index.html"><span></span>MoneyFlow</a>
 <div class="mf-links"><a href="moneyflow-commencer-ici.html">Guide</a><a href="moneyflow-blog.html">Blog</a><a href="index.html#methodes">Méthodes</a><a href="moneyflow-quiz.html">Quiz</a><a href="https://discord.gg/p5t4xSYQ" rel="noopener" target="_blank">Discord</a></div>
 <button aria-label="Changer de thème" class="mf-toggle" onclick="var t=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=t;try{localStorage.setItem('mf_theme',t)}catch(e){}"><svg class="icon"><use href="#i-moon"></use></svg></button>
+<details class="mf-menu"><summary>Menu</summary><div class="mf-panel"><a href="moneyflow-commencer-ici.html">Commencer ici</a><a href="moneyflow-quiz.html">Quiz</a><a href="index.html#methodes">Méthodes</a><a href="moneyflow-blog.html">Blog</a><a href="moneyflow-comparatif-parrainage.html">Comparatif parrainage</a><a href="moneyflow-newsletter.html">Newsletter</a><a href="https://t.me/+zNb_zWH1geI2NDlk" target="_blank" rel="noopener">Telegram</a><a href="https://discord.gg/p5t4xSYQ" target="_blank" rel="noopener">Discord</a></div></details>
 </div></nav>
 
 <div class="wrapper">
@@ -298,7 +299,7 @@
 </div>
 </a>
 <a class="article-card reveal" data-cat="freelance" data-pop="87" data-time="8" href="moneyflow-seo-freelance-sans-experience.html">
-<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-seo-freelance-sans-experience.svg"/></div>
+<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-freelance.svg"/></div>
 <div class="art-body">
 <div class="art-title">Devenir freelance sans expérience — Premier client en 7 jours</div>
 <div class="art-excerpt">La méthode exacte pour décrocher ton premier client sans CV ni portfolio professionnel.</div>
@@ -314,7 +315,7 @@
 </div>
 </a>
 <a class="article-card reveal" data-cat="trading" data-pop="88" data-time="8" href="moneyflow-seo-investir-crypto-debutant.html">
-<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-seo-investir-crypto-debutant.svg"/></div>
+<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-crypto.svg"/></div>
 <div class="art-body">
 <div class="art-title">Investir en crypto en 2026 — Guide débutant complet</div>
 <div class="art-excerpt">Bitcoin, Ethereum, DCA, sécurité — les bases pour débuter sans se faire arnaquer.</div>
@@ -322,7 +323,7 @@
 </div>
 </a>
 <a class="article-card reveal" data-cat="mindset" data-pop="84" data-time="6" href="moneyflow-seo-revenus-passifs-debutant.html">
-<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-seo-revenus-passifs-debutant.svg"/></div>
+<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-invest.svg"/></div>
 <div class="art-body">
 <div class="art-title">5 revenus passifs réalistes pour débutants en 2026</div>
 <div class="art-excerpt">Affiliation, produits numériques, parrainage automatisé, crypto passif — ce qui demande vraiment du travail au départ.</div>
@@ -330,7 +331,7 @@
 </div>
 </a>
 <a class="article-card reveal" data-cat="freelance" data-pop="81" data-time="7" href="moneyflow-seo-auto-entrepreneur-guide.html">
-<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-seo-auto-entrepreneur-guide.svg"/></div>
+<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-local.svg"/></div>
 <div class="art-body">
 <div class="art-title">Créer son auto-entreprise en 2026 — Guide étape par étape</div>
 <div class="art-excerpt">URSSAF, code APE, cotisations, plafonds — tout ce qu'il faut savoir pour se lancer légalement.</div>
@@ -338,7 +339,7 @@
 </div>
 </a>
 <a class="article-card reveal" data-cat="revente" data-pop="86" data-time="8" href="moneyflow-seo-reselling-sneakers-guide.html">
-<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-seo-reselling-sneakers-guide.svg"/></div>
+<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-revente.svg"/></div>
 <div class="art-body">
 <div class="art-title">Revente de sneakers en 2026 — méthode et marges réelles</div>
 <div class="art-excerpt">Où acheter, où revendre, les modèles les plus rentables. Le guide complet du reselling.</div>
@@ -346,7 +347,7 @@
 </div>
 </a>
 <a class="article-card reveal" data-cat="freelance" data-pop="90" data-time="7" href="moneyflow-seo-gagner-argent-ia-chatgpt.html">
-<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-seo-gagner-argent-ia-chatgpt.svg"/></div>
+<div class="art-thumb"><img alt="" loading="lazy" onerror="this.onerror=null;this.src='assets/illu-default.svg'" src="assets/illu-ia.svg"/></div>
 <div class="art-body">
 <div class="art-title">Gagner de l'argent avec ChatGPT et l'IA en 2026</div>
 <div class="art-excerpt">Consulting IA, automatisation, création de contenu assistée — les meilleures opportunités.</div>
