@@ -87,7 +87,7 @@
 <script defer="" src="assets/mf2.js"></script>
 <link href="assets/mark.svg" rel="icon" type="image/svg+xml"/>
 <script>try{if(localStorage.getItem('mf_theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script><link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/mf-base.css?v=4">
+<link rel="stylesheet" href="assets/mf-base.css?v=5">
 </head>
 <body><svg height="0" style="position:absolute" width="0"><symbol id="i-moon" viewbox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"></path></symbol></svg>
 <nav class="mf-nav"><div class="in">
@@ -129,6 +129,7 @@
 <div class="stat"><div class="stat-num"></div><div class="stat-label">RISQUE PERTE</div></div>
 </div>
 </div><figure class="mf-cover"><img alt="Graphique boursier sur écran" loading="eager" onerror="this.onerror=null;this.src='assets/illu-trading.svg'" src="assets/photos/1611974789855-9c2a0a7236a3-1200.jpg"/></figure>
+<div class="mf-key"><p>Pressé ? Lis juste les couleurs&nbsp;: <mark>à retenir</mark> <mark class="w">attention</mark></p><button type="button" aria-pressed="false" onclick="var o=document.body.classList.toggle('mf-fast');this.setAttribute('aria-pressed',o);this.textContent=o?'Tout afficher':'Voir l\'essentiel'">Voir l'essentiel</button></div>
 <div class="section-label reveal">LES NIVEAUX DE RISQUE — DU PLUS SÛR AU PLUS RISQUÉ</div>
 <div class="niveau-list reveal">
 <div class="niveau">
@@ -138,7 +139,7 @@
 <div class="niv-risk risk-zero">ZÉRO RISQUE</div><div class="niv-arrow">›</div>
 </div>
 <div class="niv-body">
-<div class="niv-desc">La base de toute épargne. Capital garanti par l'État, disponible à tout moment. Le taux change régulièrement mais reste positif. Idéal pour l'épargne de précaution (3–6 mois de dépenses).</div>
+<div class="niv-desc">La base de toute épargne. <mark>Capital garanti par l'État, disponible à tout moment.</mark> Le taux change régulièrement mais reste positif. Idéal pour l'épargne de précaution (3–6 mois de dépenses).</div>
 <div class="niv-grid">
 <div class="ng-item"><div class="ng-label">TAUX 2026</div><div class="ng-val">2,4–3%/an</div></div>
 <div class="ng-item"><div class="ng-label">PLAFOND</div><div class="ng-val">22 950€ (Livret A)</div></div>
@@ -158,7 +159,7 @@
 <div class="niv-risk risk-low">FAIBLE</div><div class="niv-arrow">›</div>
 </div>
 <div class="niv-body">
-<div class="niv-desc">Un ETF réplique un indice boursier (les 500 plus grandes entreprises américaines par exemple). Tu investis dans des centaines d'entreprises en un seul achat. Historiquement +7–10% par an sur le long terme.</div>
+<div class="niv-desc">Un ETF réplique un indice boursier (les 500 plus grandes entreprises américaines par exemple). <mark>Tu investis dans des centaines d'entreprises en un seul achat.</mark> Historiquement +7–10% par an sur le long terme.</div>
 <div class="niv-grid">
 <div class="ng-item"><div class="ng-label">RENDEMENT HIST.</div><div class="ng-val">7–10%/an</div></div>
 <div class="ng-item"><div class="ng-label">HORIZON MIN.</div><div class="ng-val">5–10 ans</div></div>
@@ -179,7 +180,7 @@
 <div class="niv-risk risk-med">MODÉRÉ</div><div class="niv-arrow">›</div>
 </div>
 <div class="niv-body">
-<div class="niv-desc">Tu achètes des actions d'entreprises spécifiques (Apple, LVMH, TotalEnergies). Plus risqué qu'un ETF car une seule entreprise peut s'effondrer. Mais potentiel de gain plus élevé si tu choisis bien.</div>
+<div class="niv-desc">Tu achètes des actions d'entreprises spécifiques (Apple, LVMH, TotalEnergies). Plus risqué qu'un ETF car <mark class="w">une seule entreprise peut s'effondrer</mark>. Mais potentiel de gain plus élevé si tu choisis bien.</div>
 <div class="niv-grid">
 <div class="ng-item"><div class="ng-label">POTENTIEL</div><div class="ng-val">Variable</div></div>
 <div class="ng-item"><div class="ng-label">RISQUE</div><div class="ng-val">Moyen à élevé</div></div>
@@ -200,7 +201,7 @@
 <div class="niv-risk risk-high">TRÈS RISQUÉ</div><div class="niv-arrow">›</div>
 </div>
 <div class="niv-body">
-<div class="niv-desc">Bitcoin, Ethereum et autres crypto. Potentiel de x5 à x100 — mais aussi de perdre 80–90% en quelques mois. Ne mets que ce que tu peux te permettre de perdre totalement.</div>
+<div class="niv-desc">Bitcoin, Ethereum et autres crypto. Potentiel de x5 à x100 — mais aussi de perdre 80–90% en quelques mois. <mark class="w">Ne mets que ce que tu peux te permettre de perdre totalement.</mark></div>
 <div class="niv-grid">
 <div class="ng-item"><div class="ng-label">POTENTIEL</div><div class="ng-val">x5 à x100</div></div>
 <div class="ng-item"><div class="ng-label">RISQUE PERTE</div><div class="ng-val">-80% à -100%</div></div>
@@ -217,14 +218,14 @@
 </div>
 <div class="section-label reveal">LES 4 RÈGLES QUE TOUT INVESTISSEUR SUIT</div>
 <div class="rule-list reveal">
-<div class="rule"><div class="rule-n">01</div><div><div class="rule-title">N'investis jamais ce que tu ne peux pas perdre</div><div class="rule-desc">Ton loyer, tes courses, ton épargne de précaution — ne touche jamais à ça. Investis uniquement l'argent dont tu n'as pas besoin dans les 5–10 prochaines années.</div></div></div>
+<div class="rule"><div class="rule-n">01</div><div><div class="rule-title">N'investis jamais ce que tu ne peux pas perdre</div><div class="rule-desc"><mark class="w">Ton loyer, tes courses, ton épargne de précaution — ne touche jamais à ça.</mark> Investis uniquement l'argent dont tu n'as pas besoin dans les 5–10 prochaines années.</div></div></div>
 <div class="rule"><div class="rule-n">02</div><div><div class="rule-title">Le temps est ton meilleur allié</div><div class="rule-desc">100€ investis chaque mois pendant 20 ans à 8%/an = 59 000€. Le même effort pendant 30 ans = 150 000€. Commence tôt, même petit.</div></div></div>
-<div class="rule"><div class="rule-n">03</div><div><div class="rule-title">Ne regarde pas ton portefeuille chaque jour</div><div class="rule-desc">La volatilité quotidienne te fera prendre de mauvaises décisions. Regarde tes investissements une fois par mois maximum. Sinon tu achètes haut et vends bas — le piège classique.</div></div></div>
-<div class="rule"><div class="rule-n">04</div><div><div class="rule-title">Diversifie toujours</div><div class="rule-desc">Ne mets pas tous tes œufs dans le même panier. ETF + quelques actions + un peu de crypto si tu veux. La diversification protège de la catastrophe totale.</div></div></div>
+<div class="rule"><div class="rule-n">03</div><div><div class="rule-title">Ne regarde pas ton portefeuille chaque jour</div><div class="rule-desc">La volatilité quotidienne te fera prendre de mauvaises décisions. <mark>Regarde tes investissements une fois par mois maximum.</mark> Sinon tu achètes haut et vends bas — le piège classique.</div></div></div>
+<div class="rule"><div class="rule-n">04</div><div><div class="rule-title">Diversifie toujours</div><div class="rule-desc">Ne mets pas tous tes œufs dans le même panier. ETF + quelques actions + un peu de crypto si tu veux. <mark>La diversification protège</mark> de la catastrophe totale.</div></div></div>
 </div>
 <div class="final-warning reveal">
 <div class="fw-title">Rappel important</div>
-<p class="fw-text">Ces informations sont éducatives uniquement. Les performances passées ne garantissent pas les performances futures. Consulte un conseiller financier agréé (AMF) avant tout investissement significatif.</p>
+<p class="fw-text">Ces informations sont éducatives uniquement. <mark class="w">Les performances passées ne garantissent pas les performances futures.</mark> Consulte un conseiller financier agréé (AMF) avant tout investissement significatif.</p>
 </div>
 <div class="cta-box reveal">
 <div class="cta-title">Rejoins la<br/><span>communauté</span></div>
